@@ -1,0 +1,11 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+globalassignmenthelp.com	TRUE	/	FALSE	1999999999	4ab0b92be15d4b67e4a4b713173012ce	1b5j3d9i6t2gv1d9rgkivfi40c
+www.globalassignmenthelp.com	TRUE	/	FALSE	1999999999	country	eyJjb3VudHJ5IjoiUEsiLCJ1c2VyX2NpdHkiOiJQdW5qYWIiLCJ1c2VyX2lwIjoiMzkuNTguMTIzLjc3IiwiY291bnRyeV9uYW1lIjoiUGFraXN0YW4ifQ%3D%3D
+globalassignmenthelp.com	TRUE	/	FALSE	1999999999	country	eyJjb3VudHJ5IjoiUEsiLCJ1c2VyX2NpdHkiOiJQdW5qYWIiLCJ1c2VyX2lwIjoiMzkuNTguMTIzLjc3IiwiY291bnRyeV9uYW1lIjoiUGFraXN0YW4ifQ%3D%3D
+globalassignmenthelp.com	TRUE	/	FALSE	1999999999	currency_data	eyJvcmRlcl9jdXJyZW5jeSI6IlBLUiIsImN1cnJlbmN5X3ZhbHVlIjoiMjkxLjAwOTU5NSIsImN1cnJlbmN5X3N5bWJvbCI6Ilx1MjBhOCJ9
+.globalassignmenthelp.com	TRUE	/	FALSE	1999999999	source_url	%2F
+globalassignmenthelp.com	TRUE	/	FALSE	1999999999	tool	1
+www.globalassignmenthelp.com	TRUE	/	FALSE	1999999999	webHost	GAH
+www.globalassignmenthelp.com	TRUE	/	FALSE	1999999999	dynamic_site_name	GAH
+
